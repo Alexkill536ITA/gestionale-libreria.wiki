@@ -2,7 +2,7 @@
 
 **Italiano**
 
-- [Home](https://github.com/Alexkill536ITA/gestionale-libreria/wiki/Home-IT)
+- [Home](it/Home.md)
 - [Installazione](it/Installazione.md)
 - [Il catalogo](it/Il-catalogo.md)
 - [Aggiungere un libro](it/Aggiungere-un-libro.md)
