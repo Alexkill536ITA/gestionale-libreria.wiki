@@ -12,7 +12,7 @@ l'installazione.
 
 ## Installare su Windows
 
-1. Scarica il file `Gestionale Libreria_0.4.0_x64-setup.exe`.
+1. Scarica il file `Gestionale Libreria_0.4.1_x64-setup.exe`.
 2. Doppio clic. L'installatore parla italiano e chiede poco.
 3. Finito: trovi il collegamento **sul desktop** e **nel menu Start**.
 
@@ -35,7 +35,7 @@ te: il codice è tutto in questo repository.
 
 ## Su un Mac
 
-Il file è `Gestionale Libreria_0.4.0_universal.dmg`, uno solo per i Mac Intel e
+Il file è `Gestionale Libreria_0.4.1_universal.dmg`, uno solo per i Mac Intel e
 per quelli con Apple Silicon: si apre, si trascina l'applicazione in
 **Applicazioni**, e da lì si avvia.
 
@@ -69,7 +69,7 @@ Incolla quel percorso nella barra di Esplora risorse e ci arrivi. Dentro trovi:
 |---|---|
 | `libreria.db` | il catalogo — è questo il file che conta |
 | `covers\` | le copertine, un JPEG per libro |
-| `backups\` | le copie automatiche, se non ne hai scelta un'altra |
+| `backups\` | i backup che chiedi tu, se non ne hai scelta un'altra |
 | `impostazioni.json` | tema, lingua, valuta, chiave API, cartella dei backup |
 
 Il **programma** invece sta altrove, in `%LOCALAPPDATA%\Gestionale Libreria\` —
