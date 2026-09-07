@@ -24,7 +24,9 @@ its own, and how to install it is in [Installation](Installation).
 | **[Publishers](Publishers)** | One publisher at a time: its works in a carousel, and the rule that holds its different names together |
 | **[Loans](Loans)** | Who has which book, for how long, and how you get it back |
 | **[Scanning the barcode](Scanning-the-barcode)** | The webcam reads the ISBN off the back cover |
-| **[Settings](Settings)** | Theme, language, currency, the metadata sources, the backup folder |
+| **[The activity log](The-activity-log)** | What you changed and when, if you turn it on — and what happens when you turn it off |
+| **[Library dictionaries](Library-dictionaries)** | Tags and authors: rename them, merge two names for the same thing, remove the ones nobody uses |
+| **[Settings](Settings)** | Theme, language, currency, the starting sort order, the metadata sources, the backup folder |
 | **[Backup and restore](Backup-and-restore)** | A copy a day, the CSV export, the way back |
 | **[Updates](Updates)** | It tells you when a new version is out, and installs nothing by itself |
 | **[FAQ](FAQ)** | When something does not add up |

@@ -24,7 +24,9 @@ come si installa sta in [Installazione](Installazione).
 | **[Gli editori](Gli-editori)** | Un editore per volta: le sue opere in un carosello, e la regola che tiene insieme i suoi nomi diversi |
 | **[I prestiti](I-prestiti)** | Chi ha quale libro, da quanto, e come te lo fai ridare |
 | **[Scansionare il codice a barre](Scansionare-il-codice-a-barre)** | La webcam legge l'ISBN dalla quarta di copertina |
-| **[Impostazioni](Impostazioni)** | Tema, lingua, valuta, le fonti dei metadati, la cartella dei backup |
+| **[Lo storico delle azioni](Lo-storico-delle-azioni)** | Cosa hai cambiato e quando, se lo accendi — e cosa succede quando lo spegni |
+| **[I dizionari del catalogo](I-dizionari-del-catalogo)** | Tag e autori: rinominarli, unire due nomi della stessa cosa, togliere quelli che non usa nessuno |
+| **[Impostazioni](Impostazioni)** | Tema, lingua, valuta, l'ordine di partenza, le fonti dei metadati, la cartella dei backup |
 | **[Backup e ripristino](Backup-e-ripristino)** | Una copia al giorno, l'esportazione in CSV, la strada per tornare indietro |
 | **[Aggiornamenti](Aggiornamenti)** | Ti avvisa se esce una versione nuova, e non installa niente da sé |
 | **[Domande frequenti](Domande-frequenti)** | Quando qualcosa non torna |
