@@ -19,6 +19,7 @@
 - [Backup e ripristino](Backup-e-ripristino)
 - [Aggiornamenti](Aggiornamenti)
 - [Domande frequenti](Domande-frequenti)
+- [Licenze dei componenti](Licenze-dei-componenti)
 
 **English**
 
@@ -39,3 +40,4 @@
 - [Backup and restore](Backup-and-restore)
 - [Updates](Updates)
 - [FAQ](FAQ)
+- [Third-party licenses](Third-party-licenses)

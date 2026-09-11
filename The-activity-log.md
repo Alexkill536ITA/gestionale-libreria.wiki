@@ -33,6 +33,22 @@ on top of a pile that stays. If you turn it off by mistake, the way back is
 [restoring a backup](Backup-and-restore) taken earlier — which brings back
 *the whole* catalogue, though, not just the log.
 
+## The log keeps one year
+
+Events older than one year are deleted **when the program starts**, and the line
+under the checkbox says so before it happens: *"The log keeps one year: events
+older than that are deleted on startup."*
+
+The cap is **fixed**: there is no box to make it longer or shorter, and that is a
+choice rather than something missing — a number to pick would be one more
+question for an answer that never changes. It is needed because the log **grows
+faster than the catalogue it describes**: every edit is one event plus one row
+per changed field, and an evening spent cataloguing leaves a few hundred behind.
+
+It is the only thing that takes events away on its own. Everything else —
+emptying it by turning the checkbox off, replacing it with a restore — is
+something you do.
+
 ## How to get there
 
 The **gear** at the top right is a menu, and it holds three entries:

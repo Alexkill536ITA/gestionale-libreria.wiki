@@ -4,27 +4,29 @@
 
 Nel catalogo ci sono valori che non hai mai digitato: li ha messi dentro il
 programma da sé, catalogando un libro, accettando un'edizione dalle fonti o
-scegliendo un'opera su AniList. Sono i **tag**, gli **autori** e i **generi** —
-elenchi che crescono da soli — e fino a oggi non si potevano correggere da
-nessuna parte.
+scegliendo un'opera su AniList. Sono i **tag**, gli **autori**, i **generi**, le
+**collane**, le **posizioni** e le **lingue** — elenchi che crescono da soli — e
+fino a oggi non si potevano correggere da nessuna parte.
 
 Questa pagina è quella porta. **L'ingranaggio in alto a destra è un menu**, e la
 prima voce è *Dizionari del catalogo*.
 
 ## Un dizionario per volta
 
-In alto il selettore, **Tag**, **Autori** o **Generi**: si guarda un elenco per
-volta, come
+In alto il selettore — **Tag**, **Autori**, **Generi**, **Collane**,
+**Posizioni**, **Lingue**: si guarda un elenco per volta, come
 [Gli editori](Gli-editori) guarda un editore per volta. Accanto al titolo il
 conto di quante voci ha quello che stai guardando — *«10 tag»* — che diventa
-*«3 di 10»* appena filtri.
+*«3 di 10»* appena filtri. I primi due sono lunghi e gli ultimi tre corti:
+qualche collana, qualche posizione, due lingue.
 
 - la **casella** cerca senza distinguere maiuscole né accenti: `citta` trova
   `Città` e `SHONEN` trova `shonen`. Basta un pezzo del nome;
 - l'interruttore **Non usati** tiene solo le voci che non stanno su niente, e
   porta il loro conto accanto all'etichetta. È il conto del dizionario scelto —
-  1 sui tag e 0 sugli autori, non 1 in tutto. **Sui generi non c'è**, per la ragione
-  scritta più sotto: un genere sta nell'elenco solo finché qualcuno lo porta;
+  1 sui tag e 0 sugli autori, non 1 in tutto. **C'è solo sui tag e sugli
+  autori**, per la ragione scritta più sotto: un genere, una collana, una
+  posizione e una lingua stanno nell'elenco solo finché qualcuno li porta;
 - l'elenco si ordina dall'intestazione, **per uso o per nome**. Apre sui tag in
   ordine di uso, dal più usato: un elenco alfabetico ce l'hai già nei
   suggerimenti del modulo;
@@ -62,13 +64,15 @@ Un tag su **zero libri e una serie** non è un valore rimasto orfano: quella ser
 lo detta ai volumi che le entreranno, e togliendolo lo toglieresti al prossimo
 volume che catalogherai. Il cestino lo sa, e resta spento.
 
-La colonna delle serie parla **sui tag e sui generi**. Un autore non appartiene a
-una serie — è il libro a portarlo — quindi sugli autori quella colonna resta un
-trattino. E un autore che sullo stesso libro scrive **e** disegna vale un libro,
-non due.
+La colonna delle serie parla **sui tag, sui generi e sulle collane**: sono i
+valori che una serie detta ai volumi che le entrano. Un autore non appartiene a
+una serie — è il libro a portarlo — e una serie non ha una posizione né una
+lingua, quindi su quei tre quella colonna resta un trattino. E un autore che
+sullo stesso libro scrive **e** disegna vale un libro, non due.
 
 Le azioni compaiono a destra passando il puntatore sulla riga: **quattro sui tag
-e sugli autori, tre sui generi**, dove il cestino non c'è.
+e sugli autori**, dove c'è anche il cestino; **tre** su generi, collane,
+posizioni e lingue.
 
 ![Una riga del dizionario, con le sue azioni](https://raw.githubusercontent.com/wiki/alexkill536ita/gestionale-libreria/immagini/dizionari-riga.png)
 
@@ -130,39 +134,50 @@ Quello che togli non è un dato, è una voce d'elenco.
 Se con **Non usati** acceso non resta niente, la pagina lo dice come la buona
 notizia che è: *«Non c'è niente da togliere»*.
 
-### Un genere non si elimina, e non è una funzione che manca
+### Quattro dizionari non si eliminano, e non è una funzione che manca
 
-Sui generi il cestino **non c'è**. Un tag è una riga di un elenco, e può restare
-lì quando l'ultimo libro che lo portava se ne va; un genere invece **non esiste
-da nessuna parte se non addosso a un libro o a una serie** — è scritto nella
-scheda del libro, non in una tabella a parte. Quindi non ci sono generi rimasti
-orfani da togliere, e per la stessa ragione l'interruttore *Non usati* lì non
-compare.
+Su generi, collane, posizioni e lingue il cestino **non c'è**. Un tag è una riga
+di un elenco, e può restare lì quando l'ultimo libro che lo portava se ne va; un
+genere invece **non esiste da nessuna parte se non addosso a un libro o a una
+serie** — è scritto nella scheda del libro, non in una tabella a parte. Quindi
+non ci sono voci rimaste orfane da togliere, e per la stessa ragione
+l'interruttore *Non usati* lì non compare.
 
-L'unica cosa che un cestino potrebbe fare sarebbe **svuotare il campo genere su
-tutti i libri che lo portano**, che è un'altra cosa: non toglieresti una voce
+L'unica cosa che un cestino potrebbe fare sarebbe **svuotare quel campo su tutti
+i libri che lo portano**, che è un'altra cosa: non toglieresti una voce
 d'elenco, cambieresti venti libri. Quello si fa dai libri, uno per uno — oppure
-si corregge il genere con *Rinomina*, che è quasi sempre quello che serviva.
+si corregge con *Rinomina*, che è quasi sempre quello che serviva.
 
 ## Vedi in catalogo
 
 L'icona della libreria apre [Il catalogo](Il-catalogo) filtrato su quel tag,
-su quell'autore o su quel genere, con il chip in cima che si toglie come tutti
-gli altri. È il modo di rispondere a «ma quali sono, questi tre libri?» prima di
-toccare qualcosa.
+su quell'autore, su quel genere, su quella collana, su quella posizione o su
+quella lingua, con il chip in cima che si toglie come tutti gli altri. È il modo
+di rispondere a «ma quali sono, questi tre libri?» prima di toccare qualcosa.
 
-## Collane, posizioni e lingue non stanno qui
+**C'è su tutti e sei.** Sulle collane è arrivata per ultima, perché il catalogo
+non aveva quel filtro e un pulsante che porta a un elenco che ignora la richiesta
+è peggio di un pulsante che non c'è: adesso il filtro c'è, e con lui il pulsante.
 
-Come il genere sono campi del libro, e la strada per portarle qui è la stessa —
-ma sono poche — qualche collana, qualche posizione, due lingue — e finché lo sono si correggono
-nel modulo del libro che le porta. Il genere è entrato perché è quello che le
-fonti riempiono da sé, ognuna con la grafia sua.
+## Due cose che rientrano da sole
 
-Fra i generi trovi **quelli del tuo catalogo**, non i quindici che il
-programma propone mentre scrivi. Se correggi un genere che era uno di quelli —
-*Manga* che diventa *Fumetto giapponese* — la parola *Manga* continuerà a
-comparire fra i suggerimenti del modulo: è il programma che la propone, non il
-tuo catalogo che se la ricorda.
+Fra i generi trovi **quelli del tuo catalogo**, non i quindici che il programma
+propone mentre scrivi. Se correggi un genere che era uno di quelli — *Manga* che
+diventa *Fumetto giapponese* — la parola *Manga* continuerà a comparire fra i
+suggerimenti del modulo: è il programma che la propone, non il tuo catalogo che
+se la ricorda.
+
+Con le lingue succede di più, e il dialogo te lo dice prima di farti premere
+*Rinomina*: le lingue che le fonti conoscono **rientrano da sé**. Le fonti
+scrivono `it`, il programma lo traduce in *Italiano* ogni volta che riempie un
+libro, e quel nome torna nell'elenco al primo libro che catalogherai. Rinominare
+*Italiano* in qualcos'altro vale per i libri che hai adesso, non per quelli che
+arriveranno.
+
+**La posizione è quella che ci guadagna di più.** È l'unico di questi valori che
+scrivi solo tu — il programma non la riempie mai — quindi una correzione qui
+tiene: sposti uno scaffale, rinomini la posizione, e quaranta libri seguono in un
+gesto.
 
 ## Resta scritto
 

@@ -33,6 +33,21 @@ smette di scrivere sopra una pila che rimane. Se lo spegni per sbaglio, la strad
 indietro è [ripristinare un backup](Backup-e-ripristino) preso prima — che
 però riporta indietro *tutto* il catalogo, non solo lo storico.
 
+## Lo storico tiene un anno
+
+Gli eventi più vecchi di un anno vengono cancellati **all'avvio del programma**,
+e sotto la casella c'è la riga che lo dice prima che succeda: *«Lo storico tiene
+un anno: gli eventi più vecchi vengono cancellati all'avvio.»*
+
+Il tetto è **fisso**: non c'è una casella per allungarlo o accorciarlo, ed è una
+scelta e non una mancanza — un numero da scegliere sarebbe una domanda in più
+per una risposta che non cambia. Serve perché lo storico **cresce più in fretta
+del catalogo che descrive**: ogni modifica è un evento più una riga per ogni
+campo cambiato, e una serata passata a catalogare ne lascia qualche centinaio.
+
+È l'unica cosa che porta via eventi da sola. Tutto il resto — svuotarlo
+spegnendo la casella, sostituirlo con un ripristino — è un gesto tuo.
+
 ## Come ci si arriva
 
 L'**ingranaggio** in alto a destra è un menu, e porta tre voci:
